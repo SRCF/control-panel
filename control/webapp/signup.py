@@ -89,7 +89,7 @@ def make_keywords(desc):
     keywords = set()
     formatted = re.sub("[^a-z]", " ", desc.lower().replace("'", ""))
     for word in formatted.split():
-        if word in ("the", "cu", "cambridge", "university", "college", "soc", "society"):
+        if word in ("the", "of", "cu", "cambridge", "university", "college", "soc", "society"):
             continue
         while word.endswith("s"):
             word = word[:-1]
